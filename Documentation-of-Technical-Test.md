@@ -58,6 +58,7 @@ necessary data (syntax and options).
 2. Patching the new data by updating a PR with curl [2].
 3. Creating a Personal Access Token (PAT[3]) was needed to write on the other
 repository because GITHUB_TOKEN was not enough.
+
 This method works, but still has flaws that need to be corrected. The two main edge
 cases are:
 1. When there is many tasks boxes in the comment.
