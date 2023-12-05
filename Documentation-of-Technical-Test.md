@@ -60,9 +60,8 @@ necessary data (syntax and options).
 repository because GITHUB_TOKEN was not enough.
 This method works, but still has flaws that need to be corrected. The two main edge
 cases are:
-1. When there is many tasks boxes in the comment. (better grep)
-2. When PR A is mentioned in other PRs than PR B (i.e., PR C, PR D, etc.). (not
-only jq[1] but all and iterate)
+1. When there is many tasks boxes in the comment.
+2. When PR A is mentioned in other PRs than PR B (i.e., PR C, PR D, etc.).
 
 [1]: https://docs.github.com/en/rest/issues/timeline?apiVersion=2022-11-28
 [2]: https://docs.github.com/en/rest/pulls/pulls?apiVersion=2022-11-28#update-a-pullrequest
